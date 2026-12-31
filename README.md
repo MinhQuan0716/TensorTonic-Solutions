@@ -13,33 +13,34 @@ This repository contains my personal solutions to these problems, automatically 
 <!-- tensortonic:start -->
 # Minh Quân Trần Trịnh's TensorTonic Solutions
 
-Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com).
+Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com/?utm_source=github&utm_medium=community&utm_campaign=solutions).
 
 <p align="center">
   <img src="https://www.tensortonic.com/api/badge/trantrinhminhquan.svg" alt="TensorTonic Verified Solutions" width="100%" />
 </p>
 
-| Problem | Description | Link |
-|---|---|---|
-| Parameter-Matched SwiGLU Block | Choose a parameter-matched SwiGLU hidden width under an available-width limit, then evaluate the bias-free block. | https://www.tensortonic.com/problems/cs336-l03-parameter-matched-swiglu |
-| ELU Activation | Apply the ELU activation element-wise, retaining positive inputs and exponentially transforming negative values. | https://www.tensortonic.com/problems/elu-activation |
-| Implement GELU Activation (Gaussian Error Linear Unit) | Implement the exact Gaussian Error Linear Unit activation element-wise with the erf function, with the formula and tests in the browser. | https://www.tensortonic.com/problems/gelu |
-| Implement Leaky ReLU (with α) | Apply Leaky ReLU element-wise with a configurable negative slope while retaining positive inputs. | https://www.tensortonic.com/problems/leaky-relu |
-| Matrix Transpose | Implement matrix transpose in NumPy without built-in transpose helpers, preserving rectangular shapes and the original input. | https://www.tensortonic.com/problems/matrix-transpose |
-| Implement ReLU Activation | Apply the ReLU activation element-wise by replacing negative values with zero and preserving nonnegative inputs. | https://www.tensortonic.com/problems/relu-activation |
-| Implement Sigmoid in NumPy | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. | https://www.tensortonic.com/problems/sigmoid-numpy |
-| BatchNorm in ResNet | Implement ResNet batch normalization with channel statistics, learned scale and bias, and training or inference behavior. | https://www.tensortonic.com/research/resnet/resnet-batch-norm |
-| Bottleneck Block | Build a ResNet bottleneck block using 1x1 channel reduction, 3x3 convolution, and 1x1 channel expansion. | https://www.tensortonic.com/research/resnet/resnet-bottleneck |
-| Convolutional Block | Implement a ResNet convolutional block with a projected shortcut that matches changed spatial and channel dimensions. | https://www.tensortonic.com/research/resnet/resnet-conv-block |
-| Full ResNet Assembly | Assemble a ResNet forward pass from the stem, residual stages, global average pooling, and the classification head. | https://www.tensortonic.com/research/resnet/resnet-full-network |
-| Identity Block | Implement a ResNet identity block with a three-layer bottleneck branch, batch normalization, ReLU, and an unchanged skip path. | https://www.tensortonic.com/research/resnet/resnet-identity-block |
-| Skip Connection Analysis | Analyze ResNet skip connections by combining residual and identity tensors and tracking gradient flow through the addition. | https://www.tensortonic.com/research/resnet/resnet-skip-connection |
-| Class Token [CLS] | Prepend a learned classification token to each Vision Transformer patch sequence for image-level prediction. | https://www.tensortonic.com/research/vit/vit-class-token |
-| ViT Encoder Block | Build a Vision Transformer encoder block with layer normalization, multi-head attention, MLP, and residual connections. | https://www.tensortonic.com/research/vit/vit-encoder-block |
-| Complete Vision Transformer | Assemble a complete Vision Transformer from patch embedding, class and position tokens, encoder blocks, and classifier. | https://www.tensortonic.com/research/vit/vit-full-network |
-| Classification Head | Implement the Vision Transformer classification head by normalizing and projecting the final class-token representation. | https://www.tensortonic.com/research/vit/vit-mlp-head |
-| Patch Embedding | Implement Vision Transformer patch embeddings by splitting images into fixed patches and linearly projecting each patch. | https://www.tensortonic.com/research/vit/vit-patch-embedding |
-| Position Embedding | Add learned positional embeddings to Vision Transformer patch-token sequences while preserving batch dimensions. | https://www.tensortonic.com/research/vit/vit-position-embedding |
+| Problem | Description |
+|---|---|
+| [Estimate a Scalar Derivative](https://www.tensortonic.com/problems/autograd-l01-finite-difference-derivative?utm_source=github&utm_medium=community&utm_campaign=solutions) | Estimate a scalar polynomial derivative with a forward finite difference using coefficients ordered by ascending power. |
+| [Parameter-Matched SwiGLU Block](https://www.tensortonic.com/problems/cs336-l03-parameter-matched-swiglu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Choose a parameter-matched SwiGLU hidden width under an available-width limit, then evaluate the bias-free block. |
+| [ELU Activation](https://www.tensortonic.com/problems/elu-activation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply the ELU activation element-wise, retaining positive inputs and exponentially transforming negative values. |
+| [Implement GELU Activation (Gaussian Error Linear Unit)](https://www.tensortonic.com/problems/gelu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the exact Gaussian Error Linear Unit activation element-wise with the erf function, with the formula and tests in the browser. |
+| [Implement Leaky ReLU (with α)](https://www.tensortonic.com/problems/leaky-relu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply Leaky ReLU element-wise with a configurable negative slope while retaining positive inputs. |
+| [Matrix Transpose](https://www.tensortonic.com/problems/matrix-transpose?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement matrix transpose in NumPy without built-in transpose helpers, preserving rectangular shapes and the original input. |
+| [Implement ReLU Activation](https://www.tensortonic.com/problems/relu-activation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply the ReLU activation element-wise by replacing negative values with zero and preserving nonnegative inputs. |
+| [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
+| [BatchNorm in ResNet](https://www.tensortonic.com/research/resnet/resnet-batch-norm?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement ResNet batch normalization with channel statistics, learned scale and bias, and training or inference behavior. |
+| [Bottleneck Block](https://www.tensortonic.com/research/resnet/resnet-bottleneck?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build a ResNet bottleneck block using 1x1 channel reduction, 3x3 convolution, and 1x1 channel expansion. |
+| [Convolutional Block](https://www.tensortonic.com/research/resnet/resnet-conv-block?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a ResNet convolutional block with a projected shortcut that matches changed spatial and channel dimensions. |
+| [Full ResNet Assembly](https://www.tensortonic.com/research/resnet/resnet-full-network?utm_source=github&utm_medium=community&utm_campaign=solutions) | Assemble a ResNet forward pass from the stem, residual stages, global average pooling, and the classification head. |
+| [Identity Block](https://www.tensortonic.com/research/resnet/resnet-identity-block?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a ResNet identity block with a three-layer bottleneck branch, batch normalization, ReLU, and an unchanged skip path. |
+| [Skip Connection Analysis](https://www.tensortonic.com/research/resnet/resnet-skip-connection?utm_source=github&utm_medium=community&utm_campaign=solutions) | Analyze ResNet skip connections by combining residual and identity tensors and tracking gradient flow through the addition. |
+| [Class Token \[CLS\]](https://www.tensortonic.com/research/vit/vit-class-token?utm_source=github&utm_medium=community&utm_campaign=solutions) | Prepend a learned classification token to each Vision Transformer patch sequence for image-level prediction. |
+| [ViT Encoder Block](https://www.tensortonic.com/research/vit/vit-encoder-block?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build a Vision Transformer encoder block with layer normalization, multi-head attention, MLP, and residual connections. |
+| [Complete Vision Transformer](https://www.tensortonic.com/research/vit/vit-full-network?utm_source=github&utm_medium=community&utm_campaign=solutions) | Assemble a complete Vision Transformer from patch embedding, class and position tokens, encoder blocks, and classifier. |
+| [Classification Head](https://www.tensortonic.com/research/vit/vit-mlp-head?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the Vision Transformer classification head by normalizing and projecting the final class-token representation. |
+| [Patch Embedding](https://www.tensortonic.com/research/vit/vit-patch-embedding?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement Vision Transformer patch embeddings by splitting images into fixed patches and linearly projecting each patch. |
+| [Position Embedding](https://www.tensortonic.com/research/vit/vit-position-embedding?utm_source=github&utm_medium=community&utm_campaign=solutions) | Add learned positional embeddings to Vision Transformer patch-token sequences while preserving batch dimensions. |
 
-View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/trantrinhminhquan)
+View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/trantrinhminhquan?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
