@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Problem | Description |
 |---|---|
 | [Estimate a Scalar Derivative](https://www.tensortonic.com/problems/autograd-l01-finite-difference-derivative?utm_source=github&utm_medium=community&utm_campaign=solutions) | Estimate a scalar polynomial derivative with a forward finite difference using coefficients ordered by ascending power. |
+| [Measure Scalar Expression Partials](https://www.tensortonic.com/problems/autograd-l01-scalar-expression-partials?utm_source=github&utm_medium=community&utm_campaign=solutions) | Estimate the three partial derivatives of a scalar expression by perturbing one input at a time. |
 | [Parameter-Matched SwiGLU Block](https://www.tensortonic.com/problems/cs336-l03-parameter-matched-swiglu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Choose a parameter-matched SwiGLU hidden width under an available-width limit, then evaluate the bias-free block. |
 | [ELU Activation](https://www.tensortonic.com/problems/elu-activation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply the ELU activation element-wise, retaining positive inputs and exponentially transforming negative values. |
 | [Implement GELU Activation (Gaussian Error Linear Unit)](https://www.tensortonic.com/problems/gelu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the exact Gaussian Error Linear Unit activation element-wise with the erf function, with the formula and tests in the browser. |
