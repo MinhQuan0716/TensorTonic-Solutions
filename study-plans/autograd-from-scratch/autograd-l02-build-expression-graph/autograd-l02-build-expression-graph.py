@@ -20,10 +20,8 @@ def build_expression_graph(leaves: list, operations: list) -> tuple:
            "parents":[]
        }
        node_list.append(parent_dict)
-    if(len(operations) == 0):
-        final_node_id = "only"
+    final_node_id = operations[-1]["id"] if operations else (leaves[-1]["id"] if leaves else "")
     for j in range(len(operations)):
-        final_node_id = operations[j]["id"]
         left_node = node_value[operations[j]["left"]]
         right_node = node_value[operations[j]["right"]]
         func = OPS[operations[j]["op"]]
